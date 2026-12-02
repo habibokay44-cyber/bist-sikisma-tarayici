@@ -1,48 +1,58 @@
-# BIST Sıkışma Taraması — 2026-12-01 09:03
+# BIST Sıkışma Taraması — 2026-12-02 16:15
 
-## Bugün kırılım yapanlar (4, en iyi 4 gösteriliyor — tamamı results.csv'de)
-
-| Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
-|---|---|---|---|---|---|---|---|---|
-| ASTOR | 72.4 | 160.90 | 156.30 (3) | 145.50 | -2.86 | 6.91 | 7 | 1.15 |
-| KBORU | 49.6 | 10.68 | 10.62 (3) | 10.10 | -0.56 | 4.9 | 5 | 0.90 |
-| A1YEN | 45.1 | 1.35 | 1.34 (3) | 1.28 | -0.74 | 4.48 | 3 | 0.90 |
-| EGEGY | 42.4 | 18.85 | 18.60 (3) | 17.70 | -1.33 | 4.84 | 6 | 0.38 |
-
-## Sıkışmada (yarın izle) (13, en iyi 13 gösteriliyor — tamamı results.csv'de)
+## Bugün kırılım yapanlar (2, en iyi 2 gösteriliyor — tamamı results.csv'de)
 
 | Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
 |---|---|---|---|---|---|---|---|---|
-| LINK | 78.4 | 2.52 | 2.52 (4) | 2.44 | 0.0 | 3.17 | 5 | 0.45 |
-| ALFAS | 77.5 | 22.10 | 22.32 (4) | 21.58 | 1.0 | 3.32 | 7 | 0.67 |
-| SMRTG | 74.4 | 4.01 | 4.05 (4) | 3.89 | 1.0 | 3.95 | 5 | 0.36 |
-| EKIM | 71.0 | 14.64 | 14.89 (3) | 14.58 | 1.71 | 2.08 | 3 | 0.52 |
-| YAPRK | 69.0 | 7.00 | 7.08 (3) | 6.85 | 1.14 | 3.25 | 4 | 0.48 |
-| EMKEL | 67.8 | 5.44 | 5.48 (3) | 5.25 | 0.74 | 4.2 | 4 | 0.46 |
-| GSDDE | 60.6 | 9.43 | 9.56 (3) | 9.26 | 1.38 | 3.14 | 4 | 0.47 |
-| USHOL | 55.2 | 47.26 | 48.00 (3) | 44.44 | 1.57 | 7.42 | 5 | 0.64 |
-| AKFIS | 46.6 | 16.10 | 16.67 (2) | 16.10 | 3.54 | 3.42 | 4 | 1.01 |
-| AHGAZ | 45.7 | 42.22 | 42.92 (3) | 41.82 | 1.66 | 2.56 | 4 | 0.93 |
-| VESTL | 42.0 | 12.45 | 12.91 (2) | 11.85 | 3.69 | 8.21 | 5 | 0.95 |
-| KCHOL | 40.9 | 189.40 | 191.40 (3) | 183.20 | 1.06 | 4.28 | 5 | 0.79 |
-| PKENT | 39.4 | 107.20 | 109.80 (3) | 103.00 | 2.43 | 6.19 | 4 | 1.03 |
+| TKFEN | 75.0 | 193.30 | 192.40 (5) | 184.80 | -0.47 | 3.95 | 10 | 0.53 |
+| NETAS | 61.3 | 46.80 | 45.82 (3) | 44.24 | -2.09 | 3.45 | 3 | 0.62 |
+
+## Sıkışmada (yarın izle) (20, en iyi 20 gösteriliyor — tamamı results.csv'de)
+
+| Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
+|---|---|---|---|---|---|---|---|---|
+| GLRMK | 88.8 | 117.10 | 117.40 (9) | 112.90 | 0.26 | 3.83 | 10 | 0.48 |
+| SMRTG | 87.0 | 3.95 | 4.05 (7) | 3.89 | 2.53 | 3.95 | 8 | 0.35 |
+| LINK | 85.4 | 2.55 | 2.59 (5) | 2.46 | 1.57 | 5.02 | 9 | 0.48 |
+| TUKAS | 80.6 | 1.87 | 1.88 (6) | 1.77 | 0.53 | 5.85 | 10 | 0.41 |
+| ODINE | 80.3 | 68.00 | 69.95 (5) | 63.80 | 2.87 | 8.79 | 6 | 0.90 |
+| GSDDE | 71.5 | 9.54 | 9.62 (7) | 9.26 | 0.84 | 3.74 | 8 | 0.46 |
+| TKNKA | 69.2 | 36.56 | 37.54 (4) | 34.98 | 2.68 | 6.82 | 5 | 0.67 |
+| ISKPL | 62.9 | 2.88 | 2.94 (5) | 2.67 | 2.08 | 9.18 | 7 | 0.64 |
+| ENDAE | 59.9 | 7.32 | 7.51 (4) | 7.30 | 2.6 | 2.8 | 4 | 1.18 |
+| SVGYO | 59.5 | 3.07 | 3.19 (5) | 2.83 | 3.91 | 11.29 | 7 | 0.74 |
+| GOLTS | 57.6 | 216.20 | 220.00 (2) | 216.20 | 1.76 | 1.73 | 4 | 0.68 |
+| ALGYO | 56.7 | 2.57 | 2.61 (4) | 2.53 | 1.56 | 3.07 | 6 | 1.04 |
+| INDES | 55.9 | 8.37 | 8.65 (4) | 7.90 | 3.35 | 8.67 | 9 | 0.85 |
+| KRGYO | 54.6 | 3.35 | 3.43 (3) | 3.27 | 2.39 | 4.66 | 5 | 0.69 |
+| AHSGY | 54.1 | 7.82 | 7.91 (3) | 7.35 | 1.15 | 7.08 | 3 | 0.60 |
+| TRGYO | 53.6 | 82.40 | 83.00 (5) | 80.55 | 0.73 | 2.95 | 7 | 0.93 |
+| GENIL | 47.7 | 4.37 | 4.45 (4) | 4.05 | 1.83 | 8.99 | 5 | 0.96 |
+| EGGUB | 46.1 | 84.70 | 88.00 (3) | 84.45 | 3.9 | 4.03 | 5 | 1.07 |
+| VEYAS | 42.3 | 68.80 | 70.35 (3) | 63.70 | 2.25 | 9.45 | 6 | 0.81 |
+| BFREN | 14.5 | 96.60 | 98.65 (2) | 94.55 | 2.12 | 4.16 | 4 | 2.64 |
 
 ## Grafikler
 
-![ASTOR](charts/ASTOR.png)
-![KBORU](charts/KBORU.png)
-![A1YEN](charts/A1YEN.png)
-![EGEGY](charts/EGEGY.png)
-![LINK](charts/LINK.png)
-![ALFAS](charts/ALFAS.png)
+![TKFEN](charts/TKFEN.png)
+![NETAS](charts/NETAS.png)
+![GLRMK](charts/GLRMK.png)
 ![SMRTG](charts/SMRTG.png)
-![EKIM](charts/EKIM.png)
-![YAPRK](charts/YAPRK.png)
-![EMKEL](charts/EMKEL.png)
+![LINK](charts/LINK.png)
+![TUKAS](charts/TUKAS.png)
+![ODINE](charts/ODINE.png)
 ![GSDDE](charts/GSDDE.png)
-![USHOL](charts/USHOL.png)
-![AKFIS](charts/AKFIS.png)
-![AHGAZ](charts/AHGAZ.png)
-![VESTL](charts/VESTL.png)
-![KCHOL](charts/KCHOL.png)
-![PKENT](charts/PKENT.png)
+![TKNKA](charts/TKNKA.png)
+![ISKPL](charts/ISKPL.png)
+![ENDAE](charts/ENDAE.png)
+![SVGYO](charts/SVGYO.png)
+![GOLTS](charts/GOLTS.png)
+![ALGYO](charts/ALGYO.png)
+![INDES](charts/INDES.png)
+![KRGYO](charts/KRGYO.png)
+![AHSGY](charts/AHSGY.png)
+![TRGYO](charts/TRGYO.png)
+![GENIL](charts/GENIL.png)
+![EGGUB](charts/EGGUB.png)
+![VEYAS](charts/VEYAS.png)
+![BFREN](charts/BFREN.png)
