@@ -1,28 +1,30 @@
-# BIST Sıkışma Taraması — 2026-12-10 08:56
+# BIST Sıkışma Taraması — 2026-12-11 10:47
 
 ## Bugün kırılım yapanlar (1, en iyi 1 gösteriliyor — tamamı results.csv'de)
 
 | Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
 |---|---|---|---|---|---|---|---|---|
-| FLAP | 34.4 | 2.39 | 2.32 (3) | 2.10 | -2.93 | 9.48 | 5 | 3.10 |
+| AHGAZ | 49.1 | 47.42 | 47.06 (2) | 45.74 | -0.76 | 2.8 | 6 | 0.09 |
 
-## Sıkışmada (yarın izle) (6, en iyi 6 gösteriliyor — tamamı results.csv'de)
+## Sıkışmada (yarın izle) (7, en iyi 7 gösteriliyor — tamamı results.csv'de)
 
 | Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
 |---|---|---|---|---|---|---|---|---|
-| KPEKS | 82.5 | 46.24 | 47.64 (5) | 43.82 | 3.03 | 8.02 | 10 | 0.61 |
-| TRALT | 71.0 | 35.30 | 36.16 (7) | 34.92 | 2.44 | 3.43 | 7 | 0.88 |
-| AKSEN | 60.2 | 61.05 | 62.45 (4) | 60.30 | 2.29 | 3.44 | 5 | 0.80 |
-| CIMSA | 56.2 | 38.64 | 38.70 (3) | 37.86 | 0.16 | 2.17 | 4 | 0.79 |
-| GMTAS | 53.9 | 46.42 | 47.58 (4) | 44.50 | 2.5 | 6.47 | 7 | 0.49 |
-| HUNER | 33.8 | 3.83 | 3.96 (4) | 3.62 | 3.39 | 8.59 | 9 | 1.26 |
+| BFREN | 84.4 | 89.75 | 90.75 (3) | 89.80 | 1.11 | 1.05 | 4 | 0.23 |
+| REEDR | 81.2 | 2.05 | 2.09 (5) | 2.02 | 1.95 | 3.35 | 6 | 0.59 |
+| AKSEN | 75.6 | 61.85 | 62.45 (6) | 60.65 | 0.97 | 2.88 | 7 | 0.69 |
+| TRALT | 74.3 | 35.26 | 36.28 (5) | 34.92 | 2.89 | 3.75 | 9 | 0.80 |
+| GMTAS | 63.9 | 46.74 | 47.58 (4) | 44.50 | 1.8 | 6.47 | 9 | 0.43 |
+| ARSAN | 56.7 | 2.98 | 3.06 (2) | 2.97 | 2.68 | 2.94 | 5 | 0.57 |
+| AKSA | 42.5 | 10.05 | 10.42 (2) | 9.89 | 3.68 | 5.09 | 6 | 0.85 |
 
 ## Grafikler
 
-![FLAP](charts/FLAP.png)
-![KPEKS](charts/KPEKS.png)
-![TRALT](charts/TRALT.png)
+![AHGAZ](charts/AHGAZ.png)
+![BFREN](charts/BFREN.png)
+![REEDR](charts/REEDR.png)
 ![AKSEN](charts/AKSEN.png)
-![CIMSA](charts/CIMSA.png)
+![TRALT](charts/TRALT.png)
 ![GMTAS](charts/GMTAS.png)
-![HUNER](charts/HUNER.png)
+![ARSAN](charts/ARSAN.png)
+![AKSA](charts/AKSA.png)
