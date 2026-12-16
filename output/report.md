@@ -1,50 +1,52 @@
-# BIST Sıkışma Taraması — 2026-12-15 15:11
+# BIST Sıkışma Taraması — 2026-12-16 10:27
 
-## Bugün kırılım yapanlar (4, en iyi 4 gösteriliyor — tamamı results.csv'de)
-
-| Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
-|---|---|---|---|---|---|---|---|---|
-| CATES | 76.5 | 24.20 | 23.96 (4) | 23.66 | -0.99 | 1.25 | 5 | 0.55 |
-| SOKM | 46.9 | 36.94 | 36.34 (2) | 34.78 | -1.62 | 4.29 | 6 | 0.51 |
-| TTKOM | 38.2 | 41.62 | 41.52 (2) | 40.64 | -0.24 | 2.12 | 4 | 0.65 |
-| TKNSA | 16.5 | 11.57 | 11.52 (3) | 10.72 | -0.43 | 6.94 | 6 | 0.73 |
-
-## Sıkışmada (yarın izle) (14, en iyi 14 gösteriliyor — tamamı results.csv'de)
+## Bugün kırılım yapanlar (6, en iyi 6 gösteriliyor — tamamı results.csv'de)
 
 | Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
 |---|---|---|---|---|---|---|---|---|
-| AYDEM | 82.9 | 15.58 | 15.77 (3) | 15.50 | 1.22 | 1.71 | 4 | 0.28 |
-| KBORU | 82.4 | 9.78 | 9.84 (4) | 9.66 | 0.61 | 1.83 | 6 | 0.49 |
-| REEDR | 79.8 | 2.11 | 2.15 (6) | 2.04 | 1.9 | 5.12 | 10 | 0.75 |
-| EBEBK | 72.2 | 64.90 | 65.85 (3) | 64.80 | 1.46 | 1.59 | 5 | 0.61 |
-| TTRAK | 61.5 | 316.75 | 317.00 (3) | 300.25 | 0.08 | 5.28 | 10 | 0.69 |
-| MOPAS | 61.3 | 13.34 | 13.48 (3) | 12.95 | 1.05 | 3.93 | 5 | 0.84 |
-| KATMR | 58.6 | 1.17 | 1.21 (2) | 1.12 | 3.42 | 7.44 | 10 | 0.73 |
-| ASUZU | 58.1 | 38.22 | 39.46 (3) | 37.30 | 3.24 | 5.47 | 7 | 0.78 |
-| KRPLS | 55.2 | 10.51 | 10.76 (5) | 10.01 | 2.38 | 6.97 | 6 | 0.90 |
-| AKSA | 51.5 | 10.05 | 10.42 (2) | 9.89 | 3.68 | 5.09 | 9 | 0.77 |
-| YUNSA | 50.7 | 6.06 | 6.18 (2) | 5.93 | 1.98 | 4.05 | 4 | 0.73 |
-| BIENY | 46.6 | 13.14 | 13.66 (2) | 13.00 | 3.96 | 4.83 | 5 | 0.89 |
-| SDTTR | 42.1 | 9.43 | 9.74 (3) | 8.92 | 3.29 | 8.42 | 8 | 1.45 |
-| GOLDA | 17.9 | 5.52 | 5.67 (2) | 5.27 | 2.72 | 7.05 | 4 | 1.82 |
+| TTRAK | 47.4 | 322.25 | 317.00 (2) | 300.25 | -1.63 | 5.28 | 9 | 0.09 |
+| SOKM | 46.9 | 36.70 | 36.34 (2) | 34.78 | -0.98 | 4.29 | 6 | 0.03 |
+| TTKOM | 38.2 | 42.12 | 41.52 (2) | 40.64 | -1.42 | 2.12 | 4 | 0.14 |
+| SDTTR | 25.7 | 10.16 | 9.74 (2) | 8.92 | -4.13 | 8.42 | 7 | 0.56 |
+| TKNSA | 16.5 | 11.64 | 11.52 (3) | 10.72 | -1.03 | 6.94 | 6 | 0.03 |
+| GOLDA | 5.6 | 5.69 | 5.55 (2) | 5.19 | -2.46 | 6.49 | 4 | 0.24 |
+
+## Sıkışmada (yarın izle) (13, en iyi 13 gösteriliyor — tamamı results.csv'de)
+
+| Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
+|---|---|---|---|---|---|---|---|---|
+| KBORU | 87.0 | 9.80 | 9.94 (5) | 9.66 | 1.43 | 2.82 | 7 | 0.47 |
+| REEDR | 80.8 | 2.11 | 2.15 (6) | 2.04 | 1.9 | 5.12 | 10 | 0.70 |
+| AYDEM | 77.4 | 15.51 | 15.95 (2) | 15.50 | 2.84 | 2.82 | 4 | 0.24 |
+| HEKTS | 75.3 | 1.43 | 1.46 (3) | 1.40 | 2.1 | 4.11 | 7 | 0.61 |
+| MOPAS | 69.6 | 13.34 | 13.38 (4) | 12.95 | 0.3 | 3.21 | 5 | 0.73 |
+| BULGS | 69.6 | 5.22 | 5.42 (6) | 4.97 | 3.83 | 8.3 | 8 | 1.07 |
+| EBEBK | 61.4 | 64.30 | 65.85 (2) | 64.25 | 2.41 | 2.43 | 5 | 0.56 |
+| ALBRK | 60.7 | 6.97 | 7.03 (4) | 6.83 | 0.86 | 2.84 | 6 | 0.79 |
+| ASUZU | 56.5 | 38.12 | 39.46 (3) | 37.30 | 3.52 | 5.47 | 7 | 0.75 |
+| AKSA | 52.1 | 10.03 | 10.42 (2) | 9.89 | 3.89 | 5.09 | 9 | 0.74 |
+| ALARK | 43.5 | 105.00 | 105.30 (2) | 101.00 | 0.29 | 4.08 | 5 | 1.04 |
+| KNFRT | 21.1 | 10.04 | 10.15 (2) | 9.18 | 1.1 | 9.56 | 6 | 0.99 |
+| KRONT | 4.4 | 18.62 | 18.73 (3) | 17.40 | 0.59 | 7.1 | 4 | 1.96 |
 
 ## Grafikler
 
-![CATES](charts/CATES.png)
+![TTRAK](charts/TTRAK.png)
 ![SOKM](charts/SOKM.png)
 ![TTKOM](charts/TTKOM.png)
+![SDTTR](charts/SDTTR.png)
 ![TKNSA](charts/TKNSA.png)
-![AYDEM](charts/AYDEM.png)
+![GOLDA](charts/GOLDA.png)
 ![KBORU](charts/KBORU.png)
 ![REEDR](charts/REEDR.png)
-![EBEBK](charts/EBEBK.png)
-![TTRAK](charts/TTRAK.png)
+![AYDEM](charts/AYDEM.png)
+![HEKTS](charts/HEKTS.png)
 ![MOPAS](charts/MOPAS.png)
-![KATMR](charts/KATMR.png)
+![BULGS](charts/BULGS.png)
+![EBEBK](charts/EBEBK.png)
+![ALBRK](charts/ALBRK.png)
 ![ASUZU](charts/ASUZU.png)
-![KRPLS](charts/KRPLS.png)
 ![AKSA](charts/AKSA.png)
-![YUNSA](charts/YUNSA.png)
-![BIENY](charts/BIENY.png)
-![SDTTR](charts/SDTTR.png)
-![GOLDA](charts/GOLDA.png)
+![ALARK](charts/ALARK.png)
+![KNFRT](charts/KNFRT.png)
+![KRONT](charts/KRONT.png)
