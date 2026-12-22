@@ -1,42 +1,44 @@
-# BIST Sıkışma Taraması — 2026-12-22 01:44
+# BIST Sıkışma Taraması — 2026-12-23 00:00
 
-## Bugün kırılım yapanlar (5, en iyi 5 gösteriliyor — tamamı results.csv'de)
-
-| Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
-|---|---|---|---|---|---|---|---|---|
-| HEKTS | 86.3 | 1.47 | 1.46 (4) | 1.39 | -0.68 | 4.79 | 9 | 1.21 |
-| MIATK | 64.5 | 22.90 | 22.10 (3) | 21.34 | -3.49 | 3.44 | 3 | 4.24 |
-| FLAP | 60.6 | 2.70 | 2.62 (3) | 2.43 | -2.96 | 7.25 | 6 | 2.22 |
-| BAHKM | 55.9 | 197.30 | 187.50 (4) | 174.00 | -4.97 | 7.2 | 6 | 1.01 |
-| BMSTL | 36.6 | 33.40 | 33.04 (3) | 31.30 | -1.08 | 5.27 | 4 | 0.81 |
-
-## Sıkışmada (yarın izle) (9, en iyi 9 gösteriliyor — tamamı results.csv'de)
+## Bugün kırılım yapanlar (2, en iyi 2 gösteriliyor — tamamı results.csv'de)
 
 | Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
 |---|---|---|---|---|---|---|---|---|
-| ARFYE | 77.1 | 12.08 | 12.27 (7) | 11.73 | 1.57 | 4.4 | 9 | 0.81 |
-| TTKOM | 68.3 | 41.98 | 41.98 (5) | 40.82 | 0.0 | 2.76 | 7 | 1.25 |
-| SAFKR | 67.3 | 12.02 | 12.20 (4) | 11.76 | 1.5 | 3.61 | 5 | 0.83 |
-| CCOLA | 60.8 | 80.30 | 80.35 (4) | 79.20 | 0.06 | 1.43 | 5 | 1.18 |
-| HUNER | 59.7 | 3.68 | 3.74 (3) | 3.64 | 1.63 | 2.67 | 4 | 0.82 |
-| THYAO | 43.6 | 337.75 | 338.75 (4) | 327.50 | 0.3 | 3.32 | 5 | 0.99 |
-| MAVI | 39.8 | 26.36 | 27.12 (3) | 26.26 | 2.88 | 3.17 | 3 | 1.21 |
-| ALCAR | 33.0 | 675.00 | 698.00 (2) | 663.00 | 3.41 | 5.01 | 5 | 1.02 |
-| ISDMR | 28.1 | 51.50 | 53.40 (2) | 50.35 | 3.69 | 5.71 | 6 | 1.73 |
+| FLAP | 45.6 | 2.80 | 2.70 (2) | 2.43 | -3.57 | 10.0 | 6 | 3.13 |
+| THYAO | 33.9 | 339.50 | 338.75 (4) | 327.50 | -0.22 | 3.32 | 5 | 0.68 |
+
+## Sıkışmada (yarın izle) (13, en iyi 13 gösteriliyor — tamamı results.csv'de)
+
+| Hisse | Skor | Kapanış | Direnç (temas) | Destek | Dirence % | Risk % | Mum | Hacim/SMA |
+|---|---|---|---|---|---|---|---|---|
+| AYDEM | 95.5 | 15.61 | 15.66 (6) | 15.47 | 0.32 | 1.21 | 7 | 0.33 |
+| ARFYE | 80.6 | 12.01 | 12.27 (7) | 11.73 | 2.16 | 4.4 | 10 | 0.79 |
+| TTKOM | 64.1 | 41.68 | 42.28 (4) | 40.82 | 1.44 | 3.45 | 8 | 1.26 |
+| GENIL | 63.4 | 4.19 | 4.34 (6) | 4.05 | 3.58 | 6.68 | 10 | 1.12 |
+| HEKTS | 59.7 | 1.46 | 1.50 (2) | 1.39 | 2.74 | 7.33 | 10 | 0.75 |
+| SKBNK | 58.2 | 3.00 | 3.10 (2) | 2.89 | 3.33 | 6.77 | 10 | 1.15 |
+| TRCAS | 57.9 | 33.46 | 33.66 (4) | 32.02 | 0.6 | 4.87 | 8 | 1.26 |
+| SSAAT | 52.0 | 20.84 | 21.20 (2) | 20.08 | 1.73 | 5.28 | 6 | 0.80 |
+| CCOLA | 47.0 | 77.50 | 80.60 (5) | 76.65 | 4.0 | 4.9 | 8 | 1.16 |
+| BMSTL | 44.8 | 32.22 | 33.30 (5) | 31.30 | 3.35 | 6.01 | 7 | 1.15 |
+| ALCAR | 38.9 | 678.00 | 695.00 (5) | 663.00 | 2.51 | 4.6 | 7 | 1.08 |
+| OZKGY | 35.3 | 10.50 | 10.68 (2) | 10.42 | 1.71 | 2.43 | 3 | 1.20 |
+| VAKBN | 33.4 | 26.74 | 27.34 (2) | 26.46 | 2.24 | 3.22 | 4 | 1.53 |
 
 ## Grafikler
 
-![HEKTS](charts/HEKTS.png)
-![MIATK](charts/MIATK.png)
 ![FLAP](charts/FLAP.png)
-![BAHKM](charts/BAHKM.png)
-![BMSTL](charts/BMSTL.png)
+![THYAO](charts/THYAO.png)
+![AYDEM](charts/AYDEM.png)
 ![ARFYE](charts/ARFYE.png)
 ![TTKOM](charts/TTKOM.png)
-![SAFKR](charts/SAFKR.png)
+![GENIL](charts/GENIL.png)
+![HEKTS](charts/HEKTS.png)
+![SKBNK](charts/SKBNK.png)
+![TRCAS](charts/TRCAS.png)
+![SSAAT](charts/SSAAT.png)
 ![CCOLA](charts/CCOLA.png)
-![HUNER](charts/HUNER.png)
-![THYAO](charts/THYAO.png)
-![MAVI](charts/MAVI.png)
+![BMSTL](charts/BMSTL.png)
 ![ALCAR](charts/ALCAR.png)
-![ISDMR](charts/ISDMR.png)
+![OZKGY](charts/OZKGY.png)
+![VAKBN](charts/VAKBN.png)
