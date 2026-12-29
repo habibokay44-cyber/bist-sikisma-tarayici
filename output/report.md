@@ -1,4 +1,4 @@
-# BIST Sıkışma Taraması — 2026-12-25 23:49
+# BIST Sıkışma Taraması — 2026-12-29 03:17
 
 ## Bugün kırılım yapanlar (3, en iyi 3 gösteriliyor — tamamı results.csv'de)
 
